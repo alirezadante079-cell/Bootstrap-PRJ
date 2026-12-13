@@ -1,0 +1,22 @@
+@font-face {
+    font-family: "BKoodakBold";
+    src: url("BKoodakBold.woff") format("woff"),
+    url("BKoodakBold.eot") format("eot"),
+    url("BKoodakBold.ttf") format("ttf");
+
+}
+body{
+    font-family: BKoodakBold Arial sans-serif ;
+}
+
+.icon{
+    color: #0d6efd;
+    background-color: #cccccc;
+    display: inline-flex;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.card-primery{
+    background-color: #1b2a4e;
+    color: white;
+}
